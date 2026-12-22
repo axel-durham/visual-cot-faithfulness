@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+outputs/
+data/generated/
+assets/style_prototypes/
+scripts/prototype_*.py
+*.pt
+*.safetensors
+.pytest_cache/

@@ -1,0 +1,23 @@
+[project]
+name = "visual-cot-faithfulness"
+version = "0.1.0"
+description = "Causal mid-CoT visual blinding and counterfactual KV-swap experiments on multimodal reasoning models."
+requires-python = ">=3.12"
+dependencies = [
+    "torch>=2.5.0",
+    "torchvision>=0.20.0",
+    "transformers>=4.57.0",
+    "accelerate>=1.0.0",
+    "pillow>=10.0.0",
+    "numpy>=1.26.0",
+    "tqdm>=4.66.0",
+    "matplotlib>=3.9.0",
+    "qwen-vl-utils>=0.0.10",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/visual_cot"]
